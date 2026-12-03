@@ -3,6 +3,13 @@
 A curated list of Telco Cloud ecosystem projects and resources.
 
 - [Awesome Squared](#awesome-squared)
+- [Open Source Cellular Network NFs](#open-source-cellular-network-nfs)
+  * [5G Network NFs](#5g-network-nfs)
+  * [4G Network NFs](#4g-network-nfs)
+  * [3G Network NFs](#3g-network-nts)
+  * [2G Network NFs](#2g-network-nfs)
+- [Private 3G-4G-5G Core Networks based on Open Source](#private-3g-4g-5g-core-networks-based-on-open-source)
+- [AI for Telcos](#ai-for-telcos)
 - [Resources](#resources)
   * [Books](#books)
   * [Courses](#courses)
@@ -20,13 +27,6 @@ A curated list of Telco Cloud ecosystem projects and resources.
   * [European Telecommunications Standards Institute - ETSI projects](#european-telecommunications-standards-institute---etsi-projects)
   * [Telecom Infra Project - TIP projects](#telecom-infra-project---tip-projects)
   * [Open Radio Access Network - O-RAN projects](#open-radio-access-network---o-ran-projects)
-- [Open Source Cellular Network NFs](#open-source-cellular-network-nfs)
-  * [5G Network NFs](#5g-network-nfs)
-  * [4G Network NFs](#4g-network-nfs)
-  * [3G Network NFs](#3g-network-nfs)
-  * [2G Network NFs](#2g-network-nfs)
-- [Private 3G-4G-5G Core Networks based on Open Source](#private-3g-4g-5g-core-networks-based-on-open-source)
-- [Artificial Intelligence for Telcos](#artificial-intelligence-for-telcos)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -37,14 +37,77 @@ A curated list of Telco Cloud ecosystem projects and resources.
   - [Awesome SysAdmin](https://github.com/kahun/awesome-sysadmin) - A curated list of open source sysadmin resources
   - [Awesome 5G](https://github.com/calee0219/awesome-5g) - Awesome lists about 5G projects
   - [Awesome Telco](https://github.com/ravens/awesome-telco) - A curated list of telco resources and projects
+  - [Awesome Telco AI](https://github.com/sofianinho/awesome-telco-ai) - A curated list of Telco AI ecosystem projects and resources
   - [Awesome SDN](https://github.com/sdnds-tw/awesome-sdn) - A awesome list about Software Defined Network (SDN)
   - [Awesome SDR](https://github.com/mendel5/sdr) - Overview of use cases and applications for software defined radios (SDR)
   - [Awesome Telco Security](https://github.com/Lofmir/awesome-telco-security) - A list of telco security resources and projects
   - [Awesome Free Cloud for Dev](https://github.com/ripienaar/free-for-dev) - A list of SaaS, PaaS and IaaS offerings that have free tiers
   - [Awesome PaaS](https://github.com/debarshibasak/awesome-paas) - A curated list of PaaS, developer platforms, Self hosted PaaS, Cloud IDEs and ADNs
   - [Awesome IoT](https://github.com/phodal/awesome-iot) - A collaborative list of great resources about IoT Framework, Library, OS, Platform
+  - [Awesome Private Wireless](https://github.com/sullivg2/awesome-private-wireless) - A curated list of awesome services, solutions and resources for private LTE and 5G networks 
+
+## Open Source Cellular Network NFs
+
+### 5G Network NFs
+
+  - [OCUDU](https://gitlab.com/ocudu/ocudu) - a complete RAN solution compliant with 3GPP and O-RAN Alliance specifications (full L1/2/3 stack), governed under the Linux Foundation
+  - [OpenAirInterface 5G RAN](https://openairinterface.org/oai-5g-ran-project/) - an open source 5G Radio Access Network supporting 5G SA & NSA
+  - [srsRAN](https://github.com/srsran/srsran_project) - a complete 5G RAN solution, featuring an ORAN-native CU/DU
+  - [Free5GC](https://free5gc.org/) - an open-source project for 5th generation (5G) mobile core networks (Release 15)
+  - [Open5GS](https://open5gs.org/) - a C-language Open Source implementation of 5G Core Network (Release-16)
+  - [OpenAirInterface 5GC](https://openairinterface.org/oai-code/) - open source 5G Core Network
+  - [SigScale CHF](https://github.com/sigscale/chf) - an open source 5G Charging Function NF
+  - [ellacore](https://github.com/ellanetworks/core) - free5GC-based core network with eBPF user plane in a single binary
+
+### 4G Network NFs
+
+  - [srsENB](https://www.srslte.com/4g) - a full-stack SDR 4G eNodeB application
+  - [OpenAirInterface 4G RAN](https://openairinterface.org/oai-code/) - open source 4G Radio Access Network
+  - [Open5GS](https://open5gs.org/) - a C-language Open Source implementation of 4G EPC
+  - [srsEPC](https://www.srslte.com/4g) - a light-weight 4G core network implementation with MME, HSS and S/P-GW
+  - [OpenAirInterface 4GC](https://openairinterface.org/oai-code/) - open source 4G Core Network
+  - [Corenet](https://github.com/mitshell/corenet) - Minimal 3G and LTE / EPC core network
+  - [OMEC](https://opennetworking.org/omec/) - an Open Source Virtualized Mobile Core Project from ONF
+  - [SigScale OCS](https://github.com/sigscale/chf) - an open source 4G Online Charging Function NF
+
+### 3G Network NFs
+
+  - [OpenBTS-UMTS ](https://github.com/RangeNetworks/OpenBTS-UMTS) - a 3G UMTS Data Radio Access Network Node
+  - [Corenet](https://github.com/mitshell/corenet) - Minimal 3G and LTE / EPC core network
+  - [OsmoSGSN](https://osmocom.org/projects/osmosgsn) - an Open Source implementation of a SGSN (Serving GPRS Support Node)
+  - [OsmoGGSN](https://osmocom.org/projects/openggsn) - an Open Source implementation of a GGSN (Gateway GPRS Support Node)
+  - [1xBTS](https://github.com/chrismoos/1xbts) - open source CDMA2000 cellular network
+
+### 2G Network NFs
+
+  - [OsmocomBB](https://osmocom.org/projects/baseband/wiki) - an Open Source GSM Baseband software implementation
+  - [OpenBTS](https://github.com/RangeNetworks/openbts) - an open source GSM+GPRS Radio Access Network Node
+  - [OsmoTRX](https://osmocom.org/projects/osmotrx) - a GSM Radio Modem based on a fork of the OpenBTS Transceiver program
+  - [OsmoBTS](https://osmocom.org/projects/osmotrx/wiki/OsmoTRX) - a software implementation of a GSM BTS
+
+## Private 3G-4G-5G Core Networks based on Open Source
+  
+  - [BubbleRAN](https://bubbleran.com) - private 4G/5G core network based on OpenAirInterface
+  - [OAIBOX](https://oaibox.com/) - private 5G core network based on OpenAirInterface
+  - [Saviah](https://www.saviah.com/en) - private 5G core network based on Free5GC
+  - [firecell](https://firecell.io/) - private 4G & 5G core networks based on OpenAirInterface
+  - [5-fi](https://5-fi.net/) - 5G private core network based on OpenAirInterface
+  - [sysmocom](https://sysmocom.de/products/cni/) - 3G & 4G private core networks based on Osmocom
+  - [NeoPlane](https://neoplane.io/) - private 4G & 5G core networks based on Open5GS
+  - [Rapid5GS](https://rapid5gs.com/) - one-command private 4G & 5G core network deployments based on Open5GS.
+
+## AI for Telcos
+
+  - [Telco-RAG](https://github.com/netop-team/Telco-RAG) - a specialized Retrieval-Augmented Generation for 3GPP documents
+  - [NVIDIA Aerial CUDA-Accelerated RAN](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) - software and tools to build, train, simulate, and deploy AI-native wireless networks
+  - [OCUDU AI Agent Skills](https://github.com/ngkore/OCUDU-AI-Agent-Skills) -  OCUDU enabled with AI Agent Skills to perform action by agents like Claude, Cursor and Windsurf
 
 ## Resources
+
+### Open Data Sets
+
+  - [SUTD 5G dataset](https://github.com/FCCLab/sutd_5g_dataset_2023) - Collected Key Performance Measurements (KPM) of a UE in a private 5G network at Singapore University of Technology and Design (SUTD)
+
 
 ### Books
 
@@ -89,6 +152,11 @@ A curated list of Telco Cloud ecosystem projects and resources.
   - [K8s introducing SCTP multihoming functionality with LoxiLB](https://www.loxilb.io/post/k8s-introducing-sctp-multihoming-functionality-with-loxilb)
   - [Guide on how to set-up Linux and Docker for real-time applications using the Ubuntu realtime-kernel/PREEMPT_RT patch](https://github.com/2b-t/linux-realtime)
   - [https://www.linutronix.de/blog/Containers-and-real-time-and-what-about-TSN](https://www.linutronix.de/blog/Containers-and-real-time-and-what-about-TSN)
+  - [Rapid Deployment LTE](https://joshlambert.xyz/rapid-deployment-lte/) - a field guide to deploying private LTE/5G on CBRS with an Open5GS core.
+
+### Tutorials
+
+  - [Private-5g-setup-with-Open5gs-and-srsRAN-and-B210](https://github.com/ManojPandekamat/Private-5g-setup-with-Open5gs-and-srsRAN-and-B210) - 5g network using Open5gs, srsRAN and USRP B210
 
 ## NF Development Projects
   - [Ligato](https://ligato.io/) - a Go Framework for Building Applications to Control and Manage Cloud Native Network Functions (CNF)
@@ -165,55 +233,3 @@ A curated list of Telco Cloud ecosystem projects and resources.
   - [ric-plt/appmgr](https://gerrit.o-ran-sc.org/r/gitweb?p=ric-plt%2Fappmgr.git;a=summary) - deployment and management of various RIC xApp applications in Kubernates environment
   - [ric-plt/jaegeradapter](https://gerrit.o-ran-sc.org/r/gitweb?p=ric-plt%2Fjaegeradapter.git;a=summary) - bootstrap project for Jaeger Agent as a side-car container
 
-## Open Source Cellular Network NFs
-
-### 5G Network NFs
-
-  - [OpenAirInterface 5G RAN](https://openairinterface.org/oai-5g-ran-project/) - an open source 5G Radio Access Network supporting 5G SA & NSA
-  - [srsRAN](https://github.com/srsran/srsran_project) - a complete 5G RAN solution, featuring an ORAN-native CU/DU
-  - [Free5GC](https://free5gc.org/) - an open-source project for 5th generation (5G) mobile core networks (Release 15)
-  - [Open5GS](https://open5gs.org/) - a C-language Open Source implementation of 5G Core Network (Release-16)
-  - [OpenAirInterface 5GC](https://openairinterface.org/oai-code/) - open source 5G Core Network
-  - [SigScale CHF](https://github.com/sigscale/chf) - an open source 5G Charging Function NF
-  - [UERANSIM](https://github.com/aligungr/UERANSIM) - Open-source 5G UE and gNodeB simulator for core network testing
-
-### 4G Network NFs
-
-  - [srsENB](https://www.srslte.com/4g) - a full-stack SDR 4G eNodeB application
-  - [OpenAirInterface 4G RAN](https://openairinterface.org/oai-code/) - open source 4G Radio Access Network
-  - [Open5GS](https://open5gs.org/) - a C-language Open Source implementation of 4G EPC
-  - [srsEPC](https://www.srslte.com/4g) - a light-weight 4G core network implementation with MME, HSS and S/P-GW
-  - [OpenAirInterface 4GC](https://openairinterface.org/oai-code/) - open source 4G Core Network
-  - [Corenet](https://github.com/mitshell/corenet) - Minimal 3G and LTE / EPC core network
-  - [OMEC](https://opennetworking.org/omec/) - an Open Source Virtualized Mobile Core Project from ONF
-  - [SigScale OCS](https://github.com/sigscale/chf) - an open source 4G Online Charging Function NF
-
-### 3G Network NFs
-
-  - [OpenBTS-UMTS ](https://github.com/RangeNetworks/OpenBTS-UMTS) - a 3G UMTS Data Radio Access Network Node
-  - [Corenet](https://github.com/mitshell/corenet) - Minimal 3G and LTE / EPC core network
-  - [OsmoSGSN](https://osmocom.org/projects/osmosgsn) - an Open Source implementation of a SGSN (Serving GPRS Support Node)
-  - [OsmoGGSN](https://osmocom.org/projects/openggsn) - an Open Source implementation of a GGSN (Gateway GPRS Support Node)
-
-### 2G Network NFs
-
-  - [OsmocomBB](https://osmocom.org/projects/baseband/wiki) - an Open Source GSM Baseband software implementation
-  - [OpenBTS](https://github.com/RangeNetworks/openbts) - an open source GSM+GPRS Radio Access Network Node
-  - [OsmoTRX](https://osmocom.org/projects/osmotrx) - a GSM Radio Modem based on a fork of the OpenBTS Transceiver program
-  - [OsmoBTS](https://osmocom.org/projects/osmotrx/wiki/OsmoTRX) - a software implementation of a GSM BTS
-
-## Private 3G-4G-5G Core Networks based on Open Source
-  
-  - [BubbleRAN](https://bubbleran.com) - private 4G/5G core network based on OpenAirInterface
-  - [OAIBOX](https://oaibox.com/) - private 5G core network based on OpenAirInterface
-  - [Saviah](https://www.saviah.com/en) - private 5G core network based on Free5GC
-  - [firecell](https://firecell.io/) - private 4G & 5G core networks based on OpenAirInterface
-  - [5-fi](https://5-fi.net/) - 5G private core network based on OpenAirInterface
-  - [sysmocom](https://sysmocom.de/products/cni/) - 3G & 4G private core networks based on Osmocom
-  - [NeoPlane](https://neoplane.io/) - private 4G & 5G core networks based on Open5GS
-
-## Artificial Intelligence for Telcos
-
-  - [Telco-RAG](https://github.com/netop-team/Telco-RAG) - a specialized Retrieval-Augmented Generation for 3GPP documents
-  - [KServe](https://kserve.github.io) - Model serving platform with autoscaling and canary rollout for network AI workloads
-  - [llm-d](https://llm-d.ai) - Distributed LLM inference on Kubernetes for telco AI deployments
