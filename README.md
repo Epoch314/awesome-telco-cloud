@@ -13,6 +13,7 @@ A curated list of Telco Cloud ecosystem projects and resources.
 - [NF Development Projects](#nf-development-projects)
 - [NF Orchestration and Automation Projects](#nf-orchestration-and-automation-projects)
   * [Linux Foundation Networking - LFN projects](#linux-foundation-networking---lfn-projects)
+  * [Linux Foundation Europe - LF Europe projects](#linux-foundation-europe---lf-europe-projects)
   * [Open Networking Foundation - ONF projects](#open-networking-foundation---onf-projects)
   * [Open Infrastructure Foundation - OIF projects](#open-infrastructure-foundation---oif-projects)
   * [Cloud Native Computing Foundation - CNCF projects](#cloud-native-computing-foundation---cncf-projects)
@@ -22,7 +23,7 @@ A curated list of Telco Cloud ecosystem projects and resources.
 - [Open Source Cellular Network NFs](#open-source-cellular-network-nfs)
   * [5G Network NFs](#5g-network-nfs)
   * [4G Network NFs](#4g-network-nfs)
-  * [3G Network NFs](#3g-network-nts)
+  * [3G Network NFs](#3g-network-nfs)
   * [2G Network NFs](#2g-network-nfs)
 - [Private 3G-4G-5G Core Networks based on Open Source](#private-3g-4g-5g-core-networks-based-on-open-source)
 - [Artificial Intelligence for Telcos](#artificial-intelligence-for-telcos)
@@ -101,6 +102,8 @@ A curated list of Telco Cloud ecosystem projects and resources.
   - [Cisco NSO developer](https://github.com/NSO-developer) - developer tools of the Cisco Network Services Orchestrator
   - [5G APIs](https://forge.3gpp.org/rep/all/5G_APIs) - OpenAPI Specification Files for 3GPP 5G Core Network
   - [Kata Containers](https://katacontainers.io/) - CRI compatible implementation of lightweight virtual machines
+  - [Containerlab](https://containerlab.dev) - Container-based lab topologies for telco and CNF testing
+  - [PacketRusher](https://github.com/HewlettPackard/PacketRusher) - High-performance 5G UE and gNB simulator with control and user plane load testing
 
 ## NF Orchestration and Automation Projects
 
@@ -114,6 +117,11 @@ A curated list of Telco Cloud ecosystem projects and resources.
   - [L3AF](https://l3af.io/) - a control plane and a marketplace for eBPF programs
   - [ONAP](https://www.onap.org/) - orchestration, management, and automation of network and edge computing services
   - [XGVela](https://xgvela.org/) - reference design of telco-PaaS to accelerate cloud native transformation for telcos
+  - [Nephio](https://nephio.org/) - Kubernetes-based automation platform for 5G network functions and infrastructure
+
+### Linux Foundation Europe - LF Europe projects
+
+  - [Sylva](https://sylva.org) - Open-source telco cloud stack for Kubernetes-based network functions
 
 ### Open Networking Foundation - ONF projects
 
@@ -129,11 +137,15 @@ A curated list of Telco Cloud ecosystem projects and resources.
   - [OpenStack Tacker](https://opendev.org/openstack/tacker/) - ETSI MANO NFV Orchestrator / VNF Manager
   - [Kata Containers](https://katacontainers.io/) - CRI compatible implementation of lightweight virtual machines
   - [Airship](https://www.airshipit.org/) - a collection of loosely coupled but interoperable open source tools that declaratively automate cloud provisioning
-
+  - [KubeVirt](https://kubevirt.io) - Kubernetes virtualization for running VM-based network functions alongside containers
 
 ### Cloud Native Computing Foundation - CNCF projects
+
   - Cloud-native Network Function (CNF) Testbed [project](https://github.com/cncf/cnf-testbed)
   - CNCF Telecom User Group [page](https://github.com/cncf/telecom-user-group)
+  - [Multus CNI](https://github.com/k8snetworkplumbingwg/multus-cni) - Meta-plugin for attaching multiple network interfaces to Kubernetes pods
+  - [SR-IOV CNI](https://github.com/k8snetworkplumbingwg/sriov-cni) - SR-IOV and DPDK network interfaces for high-throughput CNFs
+  - [Cilium](https://cilium.io) - eBPF-based networking, security, and observability for Kubernetes
 
 ### European Telecommunications Standards Institute - ETSI projects
 
@@ -163,6 +175,7 @@ A curated list of Telco Cloud ecosystem projects and resources.
   - [Open5GS](https://open5gs.org/) - a C-language Open Source implementation of 5G Core Network (Release-16)
   - [OpenAirInterface 5GC](https://openairinterface.org/oai-code/) - open source 5G Core Network
   - [SigScale CHF](https://github.com/sigscale/chf) - an open source 5G Charging Function NF
+  - [UERANSIM](https://github.com/aligungr/UERANSIM) - Open-source 5G UE and gNodeB simulator for core network testing
 
 ### 4G Network NFs
 
@@ -202,3 +215,5 @@ A curated list of Telco Cloud ecosystem projects and resources.
 ## Artificial Intelligence for Telcos
 
   - [Telco-RAG](https://github.com/netop-team/Telco-RAG) - a specialized Retrieval-Augmented Generation for 3GPP documents
+  - [KServe](https://kserve.github.io) - Model serving platform with autoscaling and canary rollout for network AI workloads
+  - [llm-d](https://llm-d.ai) - Distributed LLM inference on Kubernetes for telco AI deployments
