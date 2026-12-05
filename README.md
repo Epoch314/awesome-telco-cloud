@@ -167,6 +167,7 @@ A curated list of Telco Cloud ecosystem projects and resources.
   - [CNCF CNF Certification](https://github.com/cncf/cnf-certification) - Beta release for Cloud native Network Function Certification program
   - [cnfuzz](https://github.com/suecodelabs/cnfuzz) - Breaking Cloud Native Web APIs in their natural habitat
   - [ETSI api-test](https://forge.etsi.org/rep/nfv/api-tests) - NFV API Conformance test specification
+  - [HiCellTek 3GPP Decoder](https://hicelltek.com/en/decoder/) - Free online 3GPP Release 19 RRC, NAS, and UE capability hex decoder.
   - [Cisco NSO developer](https://github.com/NSO-developer) - developer tools of the Cisco Network Services Orchestrator
   - [5G APIs](https://forge.3gpp.org/rep/all/5G_APIs) - OpenAPI Specification Files for 3GPP 5G Core Network
   - [Kata Containers](https://katacontainers.io/) - CRI compatible implementation of lightweight virtual machines
