@@ -10,6 +10,7 @@ A curated list of Telco Cloud ecosystem projects and resources.
   * [2G Network NFs](#2g-network-nfs)
 - [Private 3G-4G-5G Core Networks based on Open Source](#private-3g-4g-5g-core-networks-based-on-open-source)
 - [AI for Telcos](#ai-for-telcos)
+- [Inference on Telco Cloud](#inference-on-telco-cloud)
 - [Resources](#resources)
   * [Books](#books)
   * [Courses](#courses)
@@ -100,6 +101,41 @@ A curated list of Telco Cloud ecosystem projects and resources.
   - [Telco-RAG](https://github.com/netop-team/Telco-RAG) - a specialized Retrieval-Augmented Generation for 3GPP documents
   - [NVIDIA Aerial CUDA-Accelerated RAN](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) - software and tools to build, train, simulate, and deploy AI-native wireless networks
   - [OCUDU AI Agent Skills](https://github.com/ngkore/OCUDU-AI-Agent-Skills) -  OCUDU enabled with AI Agent Skills to perform action by agents like Claude, Cursor and Windsurf
+
+## Inference on Telco Cloud
+
+Model inference as a telco cloud workload: serving, accelerator scheduling, edge placement, model gateways and observability on the same Kubernetes platforms that run CNFs. Inference engines themselves live in Awesome Telco AI; this section covers the platform layer that runs them on-premise, at the edge and in the core.
+
+### Model Serving on Kubernetes
+
+  - [AIBrix](https://github.com/vllm-project/aibrix) - Kubernetes-native LLM serving with autoscaling, routing and LoRA adapter management
+  - [KServe](https://github.com/kserve/kserve) - CNCF model serving platform for Kubernetes, with standardised InferenceService APIs
+  - [llm-d](https://github.com/llm-d/llm-d) - Kubernetes-native distributed LLM inference with inference-aware routing and KV-cache management
+  - [NVIDIA Dynamo](https://github.com/ai-dynamo/dynamo) - distributed inference serving framework with disaggregated prefill/decode on Kubernetes
+  - [Ray Serve](https://github.com/ray-project/ray) - scalable model serving on Ray, deployable as a Kubernetes workload
+  - [Triton Inference Server](https://github.com/triton-inference-server/server) - multi-framework inference server for GPU and CPU models, containerised for edge and core sites
+
+### GPU Scheduling and Sharing
+
+  - [HAMi](https://github.com/Project-HAMi/HAMi) - GPU sharing and fractional allocation for Kubernetes, across NVIDIA and other accelerators
+  - [KAI Scheduler](https://github.com/kai-scheduler/KAI-Scheduler) - Kubernetes scheduler for GPU workloads with fractional GPU allocation and fair sharing
+  - [NVIDIA GPU Operator](https://github.com/NVIDIA/gpu-operator) - lifecycle management of GPU drivers, device plugins and monitoring on Kubernetes nodes
+  - [Volcano](https://github.com/volcano-sh/volcano) - CNCF batch scheduler for Kubernetes with GPU-aware gang scheduling
+
+### Edge and On-Premise Inference
+
+  - [KubeEdge](https://github.com/kubeedge/kubeedge) - CNCF edge Kubernetes extending orchestration to edge sites with offline autonomy
+  - [OpenVINO Model Server](https://github.com/openvinotoolkit/model_server) - CPU-first inference serving for edge sites without GPUs
+
+### Models-as-a-Service Gateways
+
+  - [Gateway API Inference Extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) - Kubernetes Gateway API extension for routing to model endpoints by load and KV-cache state
+  - [kgateway](https://github.com/kgateway-dev/kgateway) - cloud-native API and AI gateway on Envoy for exposing model endpoints
+
+### Observability
+
+  - [DCGM Exporter](https://github.com/NVIDIA/dcgm-exporter) - Prometheus exporter for NVIDIA GPU health, utilisation and power metrics
+  - [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector) - vendor-neutral collection pipeline for metrics, traces and logs from serving workloads
 
 ## Resources
 
