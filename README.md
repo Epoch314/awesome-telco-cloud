@@ -232,4 +232,5 @@ A curated list of Telco Cloud ecosystem projects and resources.
   - [it/rtp](https://gerrit.o-ran-sc.org/r/gitweb?p=pti%2Frtp.git;a=summary) - Performance Tuned Infrastructure
   - [ric-plt/appmgr](https://gerrit.o-ran-sc.org/r/gitweb?p=ric-plt%2Fappmgr.git;a=summary) - deployment and management of various RIC xApp applications in Kubernates environment
   - [ric-plt/jaegeradapter](https://gerrit.o-ran-sc.org/r/gitweb?p=ric-plt%2Fjaegeradapter.git;a=summary) - bootstrap project for Jaeger Agent as a side-car container
+  - [openran-6g](https://github.com/nbajpai-code/6g) - zero-dependency Python 6G Open RAN (O-RAN WG1-WG11 / AI-RAN) OSS reference stack with Near-RT RIC, SMO/Non-RT RIC (A1/O1/O2), E2AP v3.0 wire codec, WG11 zero-trust guardrails, and Docker lab
 
